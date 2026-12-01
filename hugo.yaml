@@ -41,6 +41,9 @@ menu:
 
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
+  analytics:
+    google:
+      SiteVerificationTag: "auDg26XpSFiFMy_V0vG1NZiU_r0quz8u28K3kknzOvw"
   description: "Haowen Jiang: AI engineer and linguist at IBM, with a Ph.D. in Linguistics (Rice University). Specialist in Formosan languages, NLP, and applied AI."
   schema:
     publisherType: Person
