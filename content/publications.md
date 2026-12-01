@@ -1,5 +1,7 @@
 ---
 title: "Publications"
+description: "Academic publications by Haowen Jiang on Formosan languages, Austronesian linguistics, and Mandarin discourse."
+lastmod: 2026-11-26
 draft: false
 ---
 

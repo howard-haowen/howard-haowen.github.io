@@ -1,10 +1,16 @@
 ---
 title: "Profile"
+description: "Haowen Jiang's profile: Customer Success Engineer at IBM, linguist with a Ph.D. in Linguistics from Rice University, and work experience and education."
+lastmod: 2026-11-26
 draft: false
 
 ---
 
+Haowen Jiang is a Customer Success Engineer in the Strategic Client Unit at IBM and a linguist with a Ph.D. in Linguistics from Rice University. He specializes in Formosan languages, natural language processing, and applied AI, translating research judgment into practical data and AI systems.
+
 ## Experience
+
+-   Customer Success Engineer, Strategic Client Unit, [IBM](https://www.ibm.com/us-en).
 
 -   AI Engineer, Client Engineering, [IBM](https://www.ibm.com/us-en).
 

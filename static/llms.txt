@@ -2,30 +2,44 @@
 
 > AI engineer and linguist at IBM, translating research judgment into practical data and AI systems. Ph.D. in Linguistics (Rice University). Specialist in Formosan languages, NLP, and applied AI.
 
+## Key facts
+
+- Name: Haowen Jiang
+- Current role: Customer Success Engineer, Strategic Client Unit, IBM
+- Education: Ph.D. and M.A. in Linguistics, Rice University; M.A. in Linguistics, National Taiwan University; B.A. in Foreign Languages & Literatures, National Taiwan University
+- Expertise: Formosan languages, linguistics, natural language processing, applied AI
+- Website: https://hw.is-a.dev/
+
+## Contact
+
+- Email: howard.haowen@gmail.com
+- LinkedIn: https://www.linkedin.com/in/haowen-jiang-16242074/
+- GitHub: https://github.com/howard-haowen
+
 ## Profile
 
-- [Profile](/profile/) — work experience and educational background
+- [Profile](https://hw.is-a.dev/profile/) — work experience and educational background
 
 ## Work
 
-- [Work](/work/) — AI projects, tools, and applied work
+- [Work](https://hw.is-a.dev/work/) — AI projects, tools, and applied work
 
 ## Publications
 
-- [Publications](/publications/) — academic articles, book chapters, dissertations, and manuscripts on Formosan languages, Austronesian linguistics, and Mandarin discourse
+- [Publications](https://hw.is-a.dev/publications/) — academic articles, book chapters, dissertations, and manuscripts on Formosan languages, Austronesian linguistics, and Mandarin discourse
 
 ## Speaking
 
-- [Speaking](/speaking/) — public talks, workshops, and academic conference presentations
+- [Speaking](https://hw.is-a.dev/speaking/) — public talks, workshops, and academic conference presentations
 
 ## Talks
 
-- [Talks](/talks/) — invited and public-facing talk event pages with slides and posters
+- [Talks](https://hw.is-a.dev/talks/) — invited and public-facing talk event pages with slides and posters
 
 ## Certifications
 
-- [Certifications](/certifications/) — professional credentials in IBM watsonx, AI engineering, data platforms, cloud infrastructure, and applied prompt engineering
+- [Certifications](https://hw.is-a.dev/certifications/) — professional credentials in IBM watsonx, AI engineering, data platforms, cloud infrastructure, and applied prompt engineering
 
 ## Full content
 
-- [llms-full.txt](/llms-full.txt) — complete plain-text dump of all site content for LLM ingestion
+- [llms-full.txt](https://hw.is-a.dev/llms-full.txt) — complete plain-text dump of all site content for LLM ingestion

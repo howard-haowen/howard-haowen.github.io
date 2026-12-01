@@ -1,5 +1,7 @@
 ---
 title: "Work"
+description: "Applied AI projects, language tools, and professional certifications by Haowen Jiang."
+lastmod: 2026-11-26
 draft: false
 ---
 

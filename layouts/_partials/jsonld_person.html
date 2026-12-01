@@ -1,10 +1,15 @@
+{{- /* Person is emitted only on the home page and /profile/; ProfilePage only on /profile/. */ -}}
+{{- $isProfile := eq .RelPermalink "/profile/" }}
+{{- if or .IsHome $isProfile }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://hw.is-a.dev/#person",
   "name": "Haowen Jiang",
   "url": "https://hw.is-a.dev/",
-  "jobTitle": "AI Engineer",
+  "mainEntityOfPage": "https://hw.is-a.dev/profile/",
+  "jobTitle": "Customer Success Engineer",
   "worksFor": {
     "@type": "Organization",
     "name": "IBM",
@@ -22,10 +27,7 @@
       "url": "https://www.ntu.edu.tw/"
     }
   ],
-  "sameAs": [
-    "https://www.linkedin.com/in/haowen-jiang-16242074/",
-    "https://github.com/howard-haowen"
-  ],
+  "sameAs": {{ site.Params.schema.sameAs }},
   "email": "howard.haowen@gmail.com",
   "knowsAbout": [
     "AI Engineering",
@@ -40,3 +42,22 @@
   "description": "AI engineer and linguist translating research judgment into practical data and AI systems."
 }
 </script>
+{{- end }}
+{{- if $isProfile }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://hw.is-a.dev/profile/#profilepage",
+  "url": "https://hw.is-a.dev/profile/",
+  "name": {{ .Title }},
+  {{- with .Lastmod }}
+  "dateModified": "{{ .Format "2006-01-02" }}",
+  {{- end }}
+  "inLanguage": "en-US",
+  "mainEntity": {
+    "@id": "https://hw.is-a.dev/#person"
+  }
+}
+</script>
+{{- end }}

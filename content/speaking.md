@@ -1,5 +1,7 @@
 ---
 title: "Speaking"
+description: "Public talks, workshops, and academic presentations by Haowen Jiang across AI, linguistics, and language documentation."
+lastmod: 2026-11-26
 draft: false
 ---
 

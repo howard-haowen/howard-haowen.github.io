@@ -17,7 +17,7 @@ Personal portfolio site (https://hw.is-a.dev/) built with Hugo. The PaperMod the
 
 ## Gotchas
 - `--minify` strips HTML attribute quotes. Grep built HTML without quotes: `grep -c 'class=paginav'`. The quoted form returns 0 even when the element exists.
-- A project file at a theme path replaces the theme file whole. These six do: `layouts/list.html`, `layouts/single.html`, `layouts/robots.txt`, `layouts/_partials/index_profile.html`, `layouts/_partials/post_nav_links.html`, and `layouts/_partials/extend_head.html`. Theme updates don't reach them, so diff each against `themes/PaperMod/` after any submodule bump.
+- A project file at a theme path replaces the theme file whole. These seven do: `layouts/list.html`, `layouts/single.html`, `layouts/robots.txt`, `layouts/_partials/index_profile.html`, `layouts/_partials/post_nav_links.html`, `layouts/_partials/extend_head.html`, and `layouts/_partials/templates/schema_json.html` (home branch emptied because `jsonld_person.html` emits the home `Person`). Theme updates don't reach them, so diff each against `themes/PaperMod/` after any submodule bump.
 - The theme's `layouts/` and `layouts/_partials/` layout is the Hugo 0.146+ one. Put overrides at those paths, not `layouts/_default/` or `layouts/partials/`.
 - `extend_head.html` is the theme's head hook. Keep its font links, llms/JSON discovery links, and `jsonld_person.html` include.
 - `extend_footer.html` is the theme's footer hook. It builds the mobile menu toggle in JS, so `header.html` is no longer overridden. The toggle styles and the share-button rules live in `assets/css/extended/portfolio-redesign.css`.

@@ -9,6 +9,15 @@
 
 {{ $site.Params.description }}
 
+## Key facts
+- Name: {{ $site.Params.author }}
+- Current role: Customer Success Engineer, Strategic Client Unit, IBM
+- Education: Ph.D. and M.A. in Linguistics, Rice University; M.A. in Linguistics, National Taiwan University; B.A. in Foreign Languages & Literatures, National Taiwan University
+- Website: {{ $site.BaseURL }}
+- Keywords: {{ delimit $site.Params.keywords ", " }}
+{{- range $site.Params.socialIcons }}{{ if eq .name "email" }}
+- Contact: {{ .url | strings.TrimPrefix "mailto:" }}{{ end }}{{ end }}
+
 {{ with $site.GetPage "/profile" }}
 ## Profile
 {{ .RawContent | plainify }}

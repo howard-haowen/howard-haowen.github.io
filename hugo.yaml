@@ -41,7 +41,14 @@ menu:
 
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
-  description: "Haowen Jiang's portfolio website"
+  description: "Haowen Jiang: AI engineer and linguist at IBM, with a Ph.D. in Linguistics (Rice University). Specialist in Formosan languages, NLP, and applied AI."
+  schema:
+    publisherType: Person
+    # Verified third-party profiles only. ORCID, Google Scholar and Wikidata are
+    # TODO until the owner supplies URLs (see plans/ai-seo-plan.md, Task 2/6).
+    sameAs:
+      - "https://www.linkedin.com/in/haowen-jiang-16242074/"
+      - "https://github.com/howard-haowen"
   keywords: [Portfolio, AI Engineering, Linguistics, Formosan Languages, Applied AI]
   author: "Haowen Jiang"
   images: ["profile.jpeg"]

@@ -1,39 +1,19 @@
+# Default: all crawlers, including AI search and user-triggered agents
+# (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User,
+# PerplexityBot, Perplexity-User, meta-webindexer), may read the whole site.
+# Do not add named groups for them: a named group replaces the * rules.
 User-agent: *
 Allow: /
 
-# AI crawlers — explicitly allowed
+# AI training crawlers — blocked
 User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
 User-agent: anthropic-ai
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Googlebot-Extended
-Allow: /
-
 User-agent: CCBot
-Allow: /
-
 User-agent: meta-externalagent
-Allow: /
-
+User-agent: Google-Extended
 User-agent: Applebot-Extended
-Allow: /
+Disallow: /
 
 # AI discovery
 # LLM entry point: {{ .Site.BaseURL }}llms.txt
