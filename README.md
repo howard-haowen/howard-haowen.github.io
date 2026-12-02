@@ -4,7 +4,7 @@ This repository contains the source code and content for Howard Jiang's personal
 
 ## Purpose
 
-The website serves as a digital portfolio, showcasing Howard's education, experience, projects, publications, presentations, certifications, and more. It is designed to be fast, responsive, and easy to maintain.
+The website serves as a digital portfolio, showcasing Howard's profile and certifications (About), projects, talks, and research (publications and academic presentations). It is designed to be fast, responsive, and easy to maintain.
 
 ## Tools & Technologies
 
@@ -17,6 +17,10 @@ The website serves as a digital portfolio, showcasing Howard's education, experi
 ## Repository Structure
 
 - `content/` — Main website content (Markdown files for pages and sections)
+  - `profile.md` — About (experience, education, link to certifications)
+  - `projects.md` — Projects
+  - `research.md` — Research (publications and academic presentations)
+  - `talks/` and `certifications/` — one page bundle per talk or certification
 - `archetypes/` — Archetype templates for new content
 - `layouts/` — Custom layout overrides
 - `static/` — Static assets (images, files)
@@ -38,8 +42,9 @@ The website serves as a digital portfolio, showcasing Howard's education, experi
 
 1. **Start the development server**:
    ```sh
-   hugo server
+   hugo server --baseURL http://localhost:1313/ --appendPort=false
    ```
+   The two flags keep menu and asset links on localhost; plain `hugo server` links to https://hw.is-a.dev/.
 
 ## GitHub Actions
 
