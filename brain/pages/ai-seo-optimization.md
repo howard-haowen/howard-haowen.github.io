@@ -5,7 +5,7 @@ category: project
 status: active
 tags: [seo, ai, schema, llms-txt, indexing]
 created: "2026-12-01T18:27:51"
-updated: "2026-12-01T18:28:05"
+updated: "2026-12-02T15:12:19"
 ---
 
 ## compiled_truth
@@ -52,4 +52,10 @@ Ensure AI answer engines (ChatGPT, Perplexity, Claude, Gemini, Google AI Overvie
   kind: decision
   summary: "Record AI SEO implementations, decisions, and current Google/Bing/Brave indexing status"
   source: brain update-truth
+  affects: [ai-seo-optimization]
+
+- time: 2026-12-02T15:12:19
+  kind: note
+  summary: "Page names changed 2026-12-02: work.md is now projects.md (/projects/); publications.md and speaking.md merged into research.md (/research/). Old URLs are aliases; indexing requests above refer to the old URLs."
+  source: site-navigation-ia
   affects: [ai-seo-optimization]

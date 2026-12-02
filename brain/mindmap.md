@@ -2,7 +2,7 @@
 slug: mindmap
 title: Feature mindmap
 role: feature mindmap
-updated: "2026-11-25T07:29:29"
+updated: "2026-12-02T15:12:19"
 ---
 
 # Feature mindmap
@@ -11,21 +11,22 @@ updated: "2026-11-25T07:29:29"
 mindmap
   root((hw.is-a.dev))
     Content
-      Profile
-      Work
-      Speaking
-        Talks (24 entries, 2021-2025)
-      Publications
-      Certifications (44 bundles)
+      About (/profile/)
+        Certifications (44 bundles)
+      Projects (/projects/)
+      Talks (24 entries, 2021-2025)
+      Research (/research/)
+        Publications
+        Academic presentations
       Archives, Tags, Search
     Home page
       Hero title and subtitle
-      Gloss strip
-      Field card
-      Route cards
+      Gloss strip and role line
+      Field card (links to About)
+      Route cards (About, Certifications, Talks, Research)
     Theme layer
       PaperMod submodule
-      9 whole-file overrides
+      7 whole-file overrides
       Extended CSS
     AI discoverability
       llms.txt

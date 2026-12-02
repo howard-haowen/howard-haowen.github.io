@@ -2,18 +2,18 @@
 slug: background
 title: Project background
 role: project background
-updated: "2026-11-25T07:29:19"
+updated: "2026-12-02T15:12:19"
 ---
 
 # Project background
 
 ## Why
 
-Haowen Jiang's personal portfolio site (https://hw.is-a.dev/), a digital portfolio for profile, work, publications, talks and certifications (per `README.md`). The site is also meant to be discoverable by AI agents (`llms.txt`, `llms-full.txt`, JSON-LD Person, explicit AI-crawler allowances in `robots.txt`), added in the 2026-09-28 `feat(seo)` commits.
+Haowen Jiang's personal portfolio site (https://hw.is-a.dev/), a digital portfolio for his profile and certifications (About), projects, talks and research (per `README.md`). The site is also meant to be discoverable by AI agents (`llms.txt`, `llms-full.txt`, JSON-LD Person, explicit AI-crawler allowances in `robots.txt`), added in the 2026-09-28 `feat(seo)` commits.
 
 ## Goals
 
-- Present an AI engineer and linguist profile: hero title, subtitle and route cards (Profile, Work, Speaking, Publications) on the home page.
+- Present an AI engineer and linguist profile: hero title, subtitle and route cards (About, Certifications, Talks, Research) on the home page; the menu is About, Projects, Talks, Research, Search. See [[site-navigation-ia]].
 - Stay fast, responsive and easy to maintain; all content is Markdown.
 - Be machine-readable: `llms.txt`, `llms-full.txt`, `index.json` search index, JSON-LD.
 

@@ -5,7 +5,7 @@ category: project
 status: active
 tags: [optimization, papermod, ci, hugo]
 created: "2026-11-25T07:26:34"
-updated: "2026-11-26T15:53:20"
+updated: "2026-12-02T15:12:19"
 ---
 
 ## compiled_truth
@@ -82,4 +82,10 @@ All items done or closed.
   kind: decision
   summary: "Item 9 done: merged to main and deployed"
   source: Work session 2026-11-26
+  affects: [optimization-backlog]
+
+- time: 2026-12-02T15:12:19
+  kind: note
+  summary: "content/publications.md (PDF references in item 7) now lives in content/research.md after the 2026-12-02 navigation reorganisation."
+  source: site-navigation-ia
   affects: [optimization-backlog]
