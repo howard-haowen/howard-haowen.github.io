@@ -18,21 +18,21 @@ minify:
 
 menu:
   main:
-    - identifier: profile
-      name: Profile
+    - identifier: about
+      name: About
       url: /profile/
       weight: 10
-    - identifier: work
-      name: Work
-      url: /work/
+    - identifier: projects
+      name: Projects
+      url: /projects/
       weight: 20
-    - identifier: speaking
-      name: Speaking
-      url: /speaking/
+    - identifier: talks
+      name: Talks
+      url: /talks/
       weight: 30
-    - identifier: publications
-      name: Publications
-      url: /publications/
+    - identifier: research
+      name: Research
+      url: /research/
       weight: 40
     - identifier: search
       name: Search
@@ -81,7 +81,7 @@ params:
     #imageWidth: 120 # custom size
     #imageHeight: 120 # custom size
     buttons:
-    - name: Profile
+    - name: About
       url: "/profile"
     - name: Talks
       url: "/talks"

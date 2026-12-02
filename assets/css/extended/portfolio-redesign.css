@@ -129,6 +129,71 @@ button {
   color: var(--primary);
 }
 
+/* Search is demoted: icon-only on desktop, icon + label in the mobile menu. */
+#menu a[href$="/search/"]::before {
+  background: currentColor;
+  content: "";
+  display: block;
+  flex: none;
+  height: 1rem;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  width: 1rem;
+}
+
+@media (min-width: 821px) {
+  #menu li:has(> a[href$="/search/"]) {
+    align-items: center;
+    display: flex;
+    margin-inline-start: 0.5rem;
+  }
+
+  #menu a[href$="/search/"] {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 2.2rem;
+    min-width: 2.2rem;
+    padding: 0.46rem;
+    position: relative;
+  }
+
+  #menu a[href$="/search/"] span {
+    background: none;
+    border: 0;
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+  }
+
+  #menu a[href$="/search/"]:has(.active) {
+    background: rgba(42, 157, 143, 0.14);
+    border-color: rgba(42, 157, 143, 0.32);
+    color: var(--portfolio-estuary);
+  }
+
+  [data-theme="dark"] #menu a[href$="/search/"]:has(.active) {
+    color: var(--primary);
+  }
+}
+
+@media (max-width: 820px) {
+  #menu a[href$="/search/"],
+  .header-nav.is-menu-enhanced #menu a[href$="/search/"] {
+    align-items: center;
+    display: flex;
+    gap: 0.5rem;
+    padding-inline-start: 0.8rem;
+  }
+
+  .header-nav.is-menu-enhanced #menu a[href$="/search/"] span {
+    padding-inline-start: 0;
+  }
+}
+
 .menu-toggle {
   align-items: center;
   background: rgba(42, 157, 143, 0.12);

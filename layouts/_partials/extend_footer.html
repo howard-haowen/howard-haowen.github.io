@@ -19,6 +19,24 @@
         syncThemeColor();
         new MutationObserver(syncThemeColor).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
+        // The theme marks a menu item .active only on an exact URL match.
+        // Extend that to child pages (e.g. /talks/2025-ntue/ marks Talks) and add aria-current.
+        var sectionAlias = { '/certifications/': '/profile/' };
+        var currentPath = location.pathname;
+        var currentSection = currentPath;
+        Object.keys(sectionAlias).forEach(function (prefix) {
+            if (currentPath.indexOf(prefix) === 0) currentSection = sectionAlias[prefix];
+        });
+        document.querySelectorAll('#menu a').forEach(function (link) {
+            var linkPath = link.pathname;
+            if (linkPath === '/') return;
+            var isExact = currentPath === linkPath;
+            if (!isExact && currentSection.indexOf(linkPath) !== 0) return;
+            link.setAttribute('aria-current', isExact ? 'page' : 'true');
+            var label = link.querySelector('span');
+            if (label) label.classList.add('active');
+        });
+
         var nav = document.querySelector('.header-nav');
         var menu = document.getElementById('menu');
         if (!nav || !menu) return;
