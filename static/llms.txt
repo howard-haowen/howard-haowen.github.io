@@ -16,29 +16,25 @@
 - LinkedIn: https://www.linkedin.com/in/haowen-jiang-16242074/
 - GitHub: https://github.com/howard-haowen
 
-## Profile
+## About
 
-- [Profile](https://hw.is-a.dev/profile/) — work experience and educational background
+- [About](https://hw.is-a.dev/profile/) — work experience, educational background, and a link to professional certifications
 
-## Work
+## Projects
 
-- [Work](https://hw.is-a.dev/work/) — AI projects, tools, and applied work
-
-## Publications
-
-- [Publications](https://hw.is-a.dev/publications/) — academic articles, book chapters, dissertations, and manuscripts on Formosan languages, Austronesian linguistics, and Mandarin discourse
-
-## Speaking
-
-- [Speaking](https://hw.is-a.dev/speaking/) — public talks, workshops, and academic conference presentations
+- [Projects](https://hw.is-a.dev/projects/) — AI projects, tools, and applied work
 
 ## Talks
 
-- [Talks](https://hw.is-a.dev/talks/) — invited and public-facing talk event pages with slides and posters
+- [Talks](https://hw.is-a.dev/talks/) — talks on applied AI shared at universities, as event pages with slides and posters
+
+## Research
+
+- [Research](https://hw.is-a.dev/research/) — publications (articles, book chapters, dissertations, manuscripts) and academic conference and invited presentations on Formosan languages, Austronesian linguistics, and Mandarin discourse
 
 ## Certifications
 
-- [Certifications](https://hw.is-a.dev/certifications/) — professional credentials in IBM watsonx, AI engineering, data platforms, cloud infrastructure, and applied prompt engineering
+- [Certifications](https://hw.is-a.dev/certifications/) — part of About: professional credentials in IBM watsonx, AI engineering, data platforms, cloud infrastructure, and applied prompt engineering
 
 ## Full content
 

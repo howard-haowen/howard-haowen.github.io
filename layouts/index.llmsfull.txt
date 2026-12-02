@@ -23,18 +23,8 @@
 {{ .RawContent | plainify }}
 {{ end }}
 
-{{ with $site.GetPage "/work" }}
-## Work
-{{ .RawContent | plainify }}
-{{ end }}
-
-{{ with $site.GetPage "/publications" }}
-## Publications
-{{ .RawContent | plainify }}
-{{ end }}
-
-{{ with $site.GetPage "/speaking" }}
-## Speaking
+{{ with $site.GetPage "/projects" }}
+## Projects
 {{ .RawContent | plainify }}
 {{ end }}
 
@@ -46,6 +36,11 @@ Date: {{ .Date.Format "2006-01-02" }}
 {{ with .Params.tags }}Tags: {{ delimit . ", " }}{{ end }}
 URL: {{ $site.BaseURL }}{{ .RelPermalink | strings.TrimLeft "/" }}
 {{ with .RawContent }}{{ . | plainify }}{{ end }}
+{{ end }}
+
+{{ with $site.GetPage "/research" }}
+## Research
+{{ .Content | transform.HTMLToMarkdown }}
 {{ end }}
 
 ## Certifications
