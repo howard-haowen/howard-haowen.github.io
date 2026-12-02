@@ -12,13 +12,13 @@
                 <span class="gloss-unit"><b>product</b><small>usable systems</small></span>
             </div>
             <p class="hero-thesis">{{ .subtitle | markdownify }}</p>
-
+            <p class="hero-role">Customer Success Engineer at IBM · Ph.D. in Linguistics, Rice University</p>
 
             {{- partial "social_icons.html" -}}
         </div>
 
         {{- if .imageUrl -}}
-        <aside class="hero-field-card" aria-label="Annotated profile card">
+        <a class="hero-field-card" href="{{ "profile/" | relURL }}" aria-label="Field card: read the full profile">
             <div class="field-card-label">Field Card</div>
             <div class="hero-portrait">
                 {{- $img := "" }}
@@ -58,32 +58,32 @@
                     <dd>tools · talks · research</dd>
                 </div>
             </dl>
-        </aside>
+        </a>
         {{- end }}
     </div>
 
     <nav class="portfolio-routes" aria-label="Choose a portfolio route">
         <p class="routes-kicker">If you are here to</p>
         <div class="route-grid">
-            <a class="route-card" href="{{ "talks/" | relURL }}">
-                <span class="route-intent">Invite me</span>
-                <h2 class="route-title">Talks</h2>
-                <span>Public talks on AI, linguistics, and data practice.</span>
+            <a class="route-card" href="{{ "profile/" | relURL }}">
+                <span class="route-intent">Know who I am</span>
+                <h2 class="route-title">About</h2>
+                <span>Experience at IBM and education in linguistics.</span>
             </a>
             <a class="route-card" href="{{ "certifications/" | relURL }}">
                 <span class="route-intent">Verify credentials</span>
                 <h2 class="route-title">Certifications</h2>
                 <span>Verified training across AI, data, cloud, and platforms.</span>
             </a>
-            <a class="route-card" href="{{ "work/" | relURL }}">
-                <span class="route-intent">Build with me</span>
-                <h2 class="route-title">Work</h2>
-                <span>Applied AI systems, tools, and research prototypes.</span>
+            <a class="route-card" href="{{ "talks/" | relURL }}">
+                <span class="route-intent">Invite me</span>
+                <h2 class="route-title">Talks</h2>
+                <span>Talks on applied AI shared at universities.</span>
             </a>
-            <a class="route-card" href="{{ "publications/" | relURL }}">
+            <a class="route-card" href="{{ "research/" | relURL }}">
                 <span class="route-intent">Check the research</span>
-                <h2 class="route-title">Publications</h2>
-                <span>Academic research grounding the language portfolio.</span>
+                <h2 class="route-title">Research</h2>
+                <span>Publications and academic presentations.</span>
             </a>
         </div>
     </nav>

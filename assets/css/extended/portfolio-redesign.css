@@ -326,6 +326,14 @@ button {
   max-width: 38rem;
 }
 
+.hero-role {
+  color: var(--secondary);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  margin: 0 0 0.9rem;
+  text-transform: uppercase;
+}
 
 .gloss-strip {
   background: linear-gradient(90deg, color-mix(in srgb, var(--entry) 90%, transparent), color-mix(in srgb, var(--portfolio-jade) 10%, transparent));
@@ -378,12 +386,14 @@ button {
   border: 1px solid var(--border);
   border-radius: calc(var(--radius) + 10px);
   box-shadow: 0 28px 90px rgba(16, 24, 32, 0.12);
+  color: inherit;
   display: grid;
   gap: 0.85rem;
   justify-self: end;
   max-width: 390px;
   padding: 0.9rem;
   position: relative;
+  text-decoration: none;
 }
 
 .field-card-label {
