@@ -5,7 +5,7 @@ category: project
 status: active
 tags: [optimization, papermod, ci, hugo]
 created: "2026-11-25T07:26:34"
-updated: "2026-12-02T15:12:19"
+updated: "2026-12-08T20:06:27"
 ---
 
 ## compiled_truth
@@ -88,4 +88,10 @@ All items done or closed.
   kind: note
   summary: "content/publications.md (PDF references in item 7) now lives in content/research.md after the 2026-12-02 navigation reorganisation."
   source: site-navigation-ia
+  affects: [optimization-backlog]
+
+- time: 2026-12-08T20:06:27
+  kind: decision
+  summary: "Added the IBM watsonx.ai Data Preparation Sales Foundation certification page and normalized external Credly badge images to 340px wide with responsive fallback via portfolio CSS; commits 710aa54 and 390ec32."
+  source: "Git commits 710aa54, 390ec32"
   affects: [optimization-backlog]

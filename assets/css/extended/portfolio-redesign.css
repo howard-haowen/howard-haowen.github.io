@@ -594,6 +594,11 @@ button {
   box-shadow: 0 16px 44px rgba(16, 24, 32, 0.10);
 }
 
+.post-content img[src*="images.credly.com"] {
+  width: 340px;
+  max-width: 100%;
+}
+
 .post-content a {
   color: var(--portfolio-rice);
   text-decoration-color: rgba(42, 157, 143, 0.48);
