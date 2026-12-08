@@ -1,6 +1,6 @@
 # Brain Index
 
-_Auto-generated. Last updated 2026-12-02T07:12:19.637Z._
+_Auto-generated. Last updated 2026-12-08T12:06:27.627Z._
 
 - [ai-seo-optimization](pages/ai-seo-optimization.md) — category: project | tags: [seo, ai, schema, llms-txt, indexing] | ## Goal and Scope
 - [optimization-backlog](pages/optimization-backlog.md) — category: project | tags: [optimization, papermod, ci, hugo] | ## Goal
